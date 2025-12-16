@@ -1,4 +1,8 @@
+// src/main/java/ru/netology/exception/NotFoundException.java
 package ru.netology.exception;
 
-public class NotFoundException {
+public class NotFoundException extends RuntimeException {
+    public NotFoundException(String message) {
+        super(message);
+    }
 }
